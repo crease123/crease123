@@ -14,10 +14,8 @@
 
 ## 🔭 关于我
 
-- 我在 **[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH)** 上做插件 —— 把语音、日记这类日常能力接进 Agent，让它更好用一点。
-- 我在学 **多智能体、自进化与 Agent 工程化**；。
-- 做完的东西会录成视频教程，发在 [B 站](https://space.bilibili.com/650306886)。
-- 信条很简单：**边做边学，learn in public。**
+  目前在北京中关村学院学习生活。
+  信念：Agent将重塑我们整个社会的运行秩序，很多原本难以解决的问题将得到解决。未来将变得难以想象！
 
 ## ✨ 精选项目
 
@@ -30,18 +28,6 @@
 
 Agent 自己记日记：每天写一个 JSON，侧边栏把它画成可勾选待办的日历。
 `TypeScript` · `DSH 插件` · [📺 插件教学](https://www.bilibili.com/video/BV1jQsN6gEhQ/)
-
-### 🕵️ [Undercover](https://github.com/crease123/Undercover)
-
-用「谁是卧底」这个游戏，探索自进化多智能体的基本机制。
-`Python`
-
-### 🧪 [superagent-playground](https://github.com/crease123/superagent-playground)
-
-动手学习 DSH Superagent：从 GitHub 事件到任务执行与 PR 的练习项目。
-`JavaScript`
-
-<sub>👉 [更多仓库](https://github.com/crease123?tab=repositories)</sub>
 
 ## 🧰 技术栈 & 关注方向
 
