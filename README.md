@@ -15,19 +15,7 @@
 ## 🔭 关于我
 
   目前在北京中关村学院学习生活。
-  信念：Agent将重塑我们整个社会的运行秩序，很多原本难以解决的问题将得到解决。未来将变得难以想象！
-
-## ✨ 精选项目
-
-### 🎙️ [voice-call](https://github.com/crease123/voice-call) ![stars](https://img.shields.io/github/stars/crease123/voice-call?style=flat-square&label=stars&color=yellow)
-
-在 DSH 对话里直接开口说话，Agent 用语音回复。保留你原有的模型、工具与权限，不用另开一套 Agent。
-`TypeScript` · `DSH 插件` · [📺 使用教学](https://www.bilibili.com/video/BV1t9sJ6NErV/)
-
-### 🗓️ [dsh-journal-calendar](https://github.com/crease123/dsh-journal-calendar) ![stars](https://img.shields.io/github/stars/crease123/dsh-journal-calendar?style=flat-square&label=stars&color=yellow)
-
-Agent 自己记日记：每天写一个 JSON，侧边栏把它画成可勾选待办的日历。
-`TypeScript` · `DSH 插件` · [📺 插件教学](https://www.bilibili.com/video/BV1jQsN6gEhQ/)
+  信念：Agent将重塑我们整个社会的运行秩序，很多原本难以解决的问题将得到解决。未来将变得难以想象！何其幸运，生逢这个新旧交替的时代。我愿成为它的思考者、参与者与记录者。
 
 ## 🧰 技术栈 & 关注方向
 
